@@ -1,12 +1,5 @@
 <div align="center">
 
-<!-- ══════════════════════════════════════════════════════════════════ -->
-<!--                        CUSTOM BANNER                              -->
-<!-- Suggestion: Create a banner at https://capsule-render.vercel.app  -->
-<!-- with a dark gradient, particle effect, and your name in bold      -->
-<!-- Use color: 0D1117,161B22 and text: "Md Faiyaz Ansari"            -->
-<!-- ══════════════════════════════════════════════════════════════════ -->
-
 [![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1a1f2e,100:0f3460&height=220&section=header&text=Md%20Faiyaz%20Ansari&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20System%20Design&descAlignY=60&descSize=16&animation=fadeIn)](https://mdfaiyaz.netlify.app)
 
 <br/>
@@ -42,9 +35,9 @@ public class Faiyaz extends SoftwareEngineer {
 }
 ```
 
-- 🏗️ **Backend-focused engineer** who lives in JVM-land — Java, Spring Boot, REST APIs, and the system design decisions that make services maintainable at scale
-- ⚡ Equally at home on the **frontend** — React, Tailwind CSS, and a design sensibility that closes the gap between mockup and production
-- 🧠 Thinking in **failure modes, contracts, and versioned APIs** before writing the first line of code
+- 🏗️ **Backend developer** with hands-on experience in Java, Spring Boot, and REST APIs
+- ⚡ Also work on the **frontend** using React and Tailwind CSS
+- 🧠 Focused on writing clean, maintainable code and understanding how systems work
 - 📍 Based in **Greater Noida, India** | 🎓 BTech CSE '27
 
 ---
@@ -85,81 +78,14 @@ public class Faiyaz extends SoftwareEngineer {
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔬 Virtual Laboratory Platform</h3>
-      <p><strong>Status:</strong> 🟡 In Progress</p>
-      <p>Production-style EdTech system with multi-tenant RBAC architecture for teachers & students. Role-based access control, assignment workflows, and real-time feedback.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚔️ PokéVerse</h3>
-      <p><strong>Status:</strong> 🟢 <a href="https://poke-versegame.netlify.app">Live ↗</a></p>
-      <p>Interactive Pokémon Explorer & Battle Web App. Full Pokédex with 1025+ Pokémon, live search & type filters, and a turn-based battle system using Gen 3 damage formula. Vanilla JS — no framework needed.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-        <img src="https://img.shields.io/badge/PokéAPI-EF5350?style=flat-square&logo=pokemon&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎫 Train Ticket Booking System</h3>
-      <p><strong>Status:</strong> ✅ Completed (Capstone)</p>
-      <p>Console-based Java application simulating train booking with concurrent session handling via multithreading, socket-based client-server communication, and efficient in-memory data management.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Sockets-181717?style=flat-square&logo=java&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Multithreading-FF6C37?style=flat-square"/>
-        <img src="https://img.shields.io/badge/OOP-0f3460?style=flat-square"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 Auth Microservice</h3>
-      <p><strong>Status:</strong> ✅ Completed</p>
-      <p>Production-ready JWT authentication service built with Spring Boot. Secure login, token issuance, refresh flow, and role-based access control as a standalone microservice.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📰 Fake News Detection</h3>
-      <p><strong>Status:</strong> ✅ Completed</p>
-      <p>ML binary classifier distinguishing genuine from fabricated news. NLP preprocessing pipeline with TF-IDF feature extraction, trained and evaluated with Scikit-learn.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-        <img src="https://img.shields.io/badge/NLP-4B8BBE?style=flat-square"/>
-        <img src="https://img.shields.io/badge/TF--IDF-FF6C37?style=flat-square"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Developer Portfolio</h3>
-      <p><strong>Status:</strong> 🟢 <a href="https://mdfaiyaz.netlify.app">Live ↗</a></p>
-      <p>Premium 3D developer portfolio with Three.js particle field, GSAP scroll animations, glassmorphism cards, dark/light mode, and full mobile responsiveness.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-</table>
+| Project | Description | Tech | Status |
+|---------|-------------|------|--------|
+| 🔬 Virtual Laboratory Platform | EdTech platform with role-based access for teachers and students | Java, Spring Boot, JWT, MySQL, React | 🟡 In Progress |
+| ⚔️ PokéVerse | Pokémon explorer with 1025+ entries and a turn-based battle system | Vanilla JS, PokéAPI, CSS3 | [🟢 Live](https://poke-versegame.netlify.app) |
+| 🔐 Auth Microservice | JWT-based authentication service with login, token refresh, and RBAC | Spring Boot, Spring Security, MySQL | ✅ Done |
+| 🎫 Train Ticket Booking | Console app with socket-based client-server and multithreading | Java, OOP, Sockets | ✅ Done |
+| 📰 Fake News Detection | Binary classifier using NLP and TF-IDF feature extraction | Python, Scikit-learn, NLP | ✅ Done |
+| 🌐 Portfolio Website | Personal portfolio with 3D effects and scroll animations | Three.js, GSAP, CSS3 | [🟢 Live](https://mdfaiyaz.netlify.app) |
 
 ---
 
@@ -167,20 +93,14 @@ public class Faiyaz extends SoftwareEngineer {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ansfaiz&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ansfaiz&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=ansfaiz&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"/>
+<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ansfaiz&layout=compact&langs_count=6&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ansfaiz&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6C37&currStreakLabel=58A6FF)](https://github.com/ansfaiz)
-
-</div>
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ansfaiz&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FF6C37&area=true&hide_border=true)](https://github.com/ansfaiz)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ansfaiz&theme=github-dark-blue&hide_border=true&background=0D1117)](https://github.com/ansfaiz)
 
 </div>
 
