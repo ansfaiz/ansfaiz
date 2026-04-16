@@ -25,8 +25,7 @@ public class Faiyaz extends SoftwareEngineer {
   private final String  role      = "Backend SDE";
   private final String  college   = "KCC Institute of Technology & Management, Greater Noida";
   private final String  degree    = "B.Tech CSE — Graduating 2027";
-  private final String[] stack    = { "Java", "Spring Boot", "MySQL", "React", "JWT" };
-  private final double  gpa       = 7.87;
+  private final String[] stack    = { "Java", "Spring Boot", "MySQL", "React", "JWT" }; 
   private final boolean available = true;   // Open to SDE full-time offers ✅
 
   public String getGoal() {
